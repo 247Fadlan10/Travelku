@@ -223,12 +223,11 @@
         Perbarui data booking wisata dengan tampilan modern dan profesional
     </p>
 
-    {{-- ERROR --}}
     @if ($errors->any())
 
         <div class="alert-modern mb-4">
 
-            <ul>
+            <ul class="mb-0">
 
                 @foreach ($errors->all() as $error)
 

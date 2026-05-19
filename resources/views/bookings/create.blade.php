@@ -188,6 +188,24 @@
         Tambahkan data booking wisata dengan lengkap
     </p>
 
+    @if ($errors->any())
+
+        <div class="alert-modern mb-4">
+
+            <ul class="mb-0">
+
+                @foreach ($errors->all() as $error)
+
+                    <li>{{ $error }}</li>
+
+                @endforeach
+
+            </ul>
+
+        </div>
+
+    @endif
+
     <form action="{{ route('bookings.store') }}"
           method="POST">
 
