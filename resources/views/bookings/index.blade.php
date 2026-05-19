@@ -301,7 +301,7 @@
 
         </div>
 
-        <div class="d-flex gap-2">
+        <div class="d-flex gap-2 align-items-center">
 
             <a href="/bookings-export"
             class="btn btn-modern btn-success-modern">
@@ -318,6 +318,23 @@
                 Tambah Booking
 
             </a>
+
+            {{-- LOGOUT --}}
+            <form action="{{ route('logout') }}"
+            method="POST">
+
+                @csrf
+
+                <button type="submit"
+                class="btn btn-modern btn-danger-modern">
+
+                    <i class="bi bi-box-arrow-right"></i>
+
+                    Logout
+
+                </button>
+
+            </form>
 
         </div>
 
