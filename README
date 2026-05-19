@@ -1,0 +1,283 @@
+# README - TravelKu Booking Management System
+
+## 1. Deskripsi Project
+
+TravelKu adalah sistem manajemen booking wisata berbasis Laravel yang digunakan untuk mengelola data pemesanan paket wisata secara modern dan profesional. Sistem ini memiliki fitur CRUD booking, dashboard modern, filter data, serta validasi form untuk membantu pengelolaan pemesanan wisata dengan lebih mudah dan efisien.
+
+---
+
+# 2. Cara Menjalankan Project di Lokal
+
+## Requirement
+
+Pastikan sudah menginstall:
+
+* PHP 8.2+
+* Composer
+* Node.js & NPM
+* MySQL / MariaDB
+* Laragon / XAMPP
+
+---
+
+## Langkah Instalasi
+
+### 1. Clone / Download Project
+
+```bash id="m22aqm"
+git clone https://github.com/username/travelku.git
+```
+
+atau extract file project.
+
+---
+
+### 2. Masuk ke Folder Project
+
+```bash id="19mj8v"
+cd travelku
+```
+
+---
+
+### 3. Install Dependency PHP
+
+```bash id="h0pv1f"
+composer install
+```
+
+---
+
+### 4. Install Dependency Frontend
+
+```bash id="o6qy7w"
+npm install
+```
+
+---
+
+### 5. Copy File Environment
+
+```bash id="x8l0wv"
+cp .env.example .env
+```
+
+---
+
+### 6. Generate APP_KEY
+
+```bash id="90mz4j"
+php artisan key:generate
+```
+
+---
+
+### 7. Atur Database di `.env`
+
+Contoh:
+
+```env id="lv1w4u"
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=travelku
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+---
+
+### 8. Jalankan Migration
+
+```bash id="5v8s7d"
+php artisan migrate
+```
+
+---
+
+### 9. Jalankan Vite
+
+```bash id="rj6ff8"
+npm run dev
+```
+
+---
+
+### 10. Jalankan Laravel
+
+```bash id="skry08"
+php artisan serve
+```
+
+---
+
+### 11. Akses Website
+
+```plaintext id="vhfp2m"
+http://127.0.0.1:8000
+```
+
+---
+
+# 3. Stack / Teknologi yang Digunakan
+
+| Teknologi         | Fungsi            | Alasan                                |
+| ----------------- | ----------------- | ------------------------------------- |
+| Laravel 13        | Backend Framework | Struktur MVC rapi, aman, dan scalable |
+| Bootstrap 5       | UI Framework      | Responsive dan mudah dikustomisasi    |
+| Blade             | Template Engine   | Ringan dan terintegrasi Laravel       |
+| MySQL             | Database          | Stabil dan umum digunakan             |
+| Vite              | Asset Builder     | Build frontend lebih cepat            |
+| Bootstrap Icons   | Icon UI           | Tampilan lebih modern                 |
+| CSS Glassmorphism | UI Styling        | Memberikan kesan premium modern       |
+
+---
+
+# 4. Fitur yang Sudah Selesai
+
+## Booking Management
+
+* Tambah booking
+* Edit booking
+* Hapus booking
+* List booking
+* Pagination booking
+
+---
+
+## Dashboard
+
+* Total booking
+* Estimasi pendapatan
+* Export CSV
+* Filter booking
+* Modern dark dashboard UI
+
+---
+
+## Validasi
+
+* Validasi input backend Laravel
+* Validasi frontend
+* Error handling form
+
+---
+
+## UI/UX
+
+* Responsive design
+* Glassmorphism UI
+* Modern dark theme
+* Bootstrap pagination
+
+---
+
+# 5. Asumsi / Keputusan Teknis
+
+## Menggunakan Laravel
+
+Dipilih karena:
+
+* struktur project rapi
+* mudah dikembangkan
+* mendukung MVC
+* memiliki keamanan yang baik
+
+---
+
+## Menggunakan Bootstrap
+
+Dipilih karena:
+
+* responsive
+* cepat dikembangkan
+* mudah dikombinasikan dengan custom CSS
+
+---
+
+## Menggunakan Glassmorphism Dark UI
+
+Dipilih untuk:
+
+* meningkatkan visual modern
+* memberikan kesan premium
+* meningkatkan user experience
+
+---
+
+## Menggunakan Pagination
+
+Digunakan agar:
+
+* data lebih ringan
+* performa lebih baik
+* tampilan lebih rapi
+
+---
+
+# 6. Hal yang Ingin Diperbaiki Jika Memiliki Waktu Lebih Banyak
+
+## Security
+
+* Authentication system
+* Role management
+* Activity log
+
+---
+
+## Performance
+
+* Cache optimization
+* Query optimization
+* Lazy loading data
+
+---
+
+## Features
+
+* Payment gateway integration
+* Booking calendar
+* Export Excel & PDF
+* Report analytics
+
+---
+
+## UI/UX
+
+* Sidebar navigation
+* Realtime notification
+* Skeleton loading
+* Animation enhancement
+* Mobile app version
+
+---
+
+# 7. Developer Notes
+
+Project ini dikembangkan menggunakan pendekatan MVC Laravel dengan fokus pada:
+
+* clean code
+* responsive UI
+* modern user interface
+* maintainability
+
+---
+
+# 8. Deployment
+
+Project dapat dijalankan pada:
+
+* Laragon
+* XAMPP
+
+---
+
+# 10. Author
+
+Developed by:
+
+* Fadlan Ananda Firman
+
+Project:
+
+* TravelKu Booking Management System
